@@ -1,0 +1,54 @@
+# Gradle
+.gradle/
+build/
+
+# Kotlin
+.kotlin/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+out/
+
+# Android
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+
+# Native build output
+.cxx/
+.externalNativeBuild/
+
+# Keystore / signing
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+key.properties
+release.properties
+
+# Secrets / env
+.env
+.env.*
+secrets.properties
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
